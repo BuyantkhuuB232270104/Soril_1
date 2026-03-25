@@ -53,8 +53,11 @@ Terminal-аар орсон MySQL Command Line screenshot
 ![alt text](image.png)
 ![alt text](image-1.png)
 ![alt text](image-2.png)
+![alt text](image-3.png)
+![alt text](dro.png)
+![alt text](restore.png)
 ## Оюутны мэдээлэл
 - Нэр: Ч.Буянтхүү
 - Код: B232270104
 ### GitHub Repository
-Repository link:
+Repository link:https://github.com/BuyantkhuuB232270104/Soril_1
